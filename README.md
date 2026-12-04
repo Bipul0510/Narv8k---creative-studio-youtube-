@@ -1,3 +1,2 @@
 Content list :
 
-- Gameplay Thumbnail
